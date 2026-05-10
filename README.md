@@ -1,4 +1,4 @@
-#  Jeu de Nim — SFML | Méthode Minimax
+#  Jeu de Nim   | Méthode Minimax
 
 Un jeu de Nim graphique avec une IA basée sur l'algorithme Minimax.
 
