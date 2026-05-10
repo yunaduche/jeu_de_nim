@@ -1,0 +1,26 @@
+# Build
+build/
+CMakeFiles/
+cmake-build-*/
+
+# CMake cache / logs
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+
+# Executables
+NimGame
+*.exe
+*.out
+
+# Assets copiés à côté de l’exécutable (générés/dupliqués après build)
+assets/
+build/assets/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
